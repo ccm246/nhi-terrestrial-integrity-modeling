@@ -1,3 +1,5 @@
+> **Note.** Written for the first forest/grassland split runs (second-machine instructions). The general instructions are now in [docs/2_forest_grassland_split.md](../../docs/2_forest_grassland_split.md).
+
 # Grass v2: habitat-split grassland zone and reference (second-machine instructions)
 
 Grassland zone = habitat split code 3 (natural, Hansen canopy <= 20 %) plus, with `--dry-woodland`,

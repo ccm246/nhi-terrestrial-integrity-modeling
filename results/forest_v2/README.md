@@ -1,3 +1,5 @@
+> **Note.** Written for the first forest/grassland split runs (second-machine instructions). The general instructions are now in [docs/2_forest_grassland_split.md](../../docs/2_forest_grassland_split.md).
+
 # Forest v2: canopy + human-pressure reference (second-machine instructions)
 
 Reference sites = forest zone (Hansen canopy > 20 % on >= half of a 500 m cell, loss through 2018

@@ -1,3 +1,5 @@
+> **Historical.** This folder holds an earlier set of runs, kept for the record. The current workflow is described in [README_FORK.md](../../README_FORK.md).
+
 # Forest workflow (same pipeline, different reference layer)
 
 Reference sites come from the forest team's package (`Reference_class.tif`, ~300 m, EPSG:4326:

@@ -1,3 +1,5 @@
+> **Historical.** This folder holds an earlier set of runs, kept for the record. The current workflow is described in [README_FORK.md](../../README_FORK.md).
+
 # Wave 1: the initial (stock) workflow applied to more landscapes
 
 Frozen on 2026-10-23 (git tag `wave1-initial-workflow`). Nothing here changes the

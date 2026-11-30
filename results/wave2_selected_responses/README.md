@@ -1,3 +1,5 @@
+> **Historical.** This folder holds an earlier set of runs, kept for the record. The current workflow is described in [README_FORK.md](../../README_FORK.md).
+
 # Wave 2: restrict models to responses that fitted well (option 1)
 
 Only change vs wave 1 (tag `wave1-initial-workflow`): `model.responses` in each
