@@ -26,7 +26,7 @@ NAMES = {"kaza": "KAZA", "pacha": "PACHA", "central_india_boundary": "Central In
          "soknot": "SOKNOT", "carpathian": "Carpathian", "sabah": "Sabah", "seka": "SEKA",
          "adirondacks": "Adirondacks", "nepal_tal_2026": "Nepal TAL 2026",
          "adirondacks_large": "Adirondacks (large extent)", "upper_midwest": "Upper Midwest (Wisconsin natural areas)", "upper_midwest_bw": "Upper Midwest (Wisconsin + Boundary Waters)", "upper_midwest_ladder": "Upper Midwest (human-modification ladder)", "guatemala": "Guatemala",
-         "guatemala_pa": "Guatemala (highland protected areas in reference)", "guatemala_mid": "Guatemala (highland forest in reference)"}
+         "sumatra": "Sumatra (hand-drawn reference)", "sumatra_ladder": "Sumatra (human-modification ladder)", "guatemala_pa": "Guatemala (highland protected areas in reference)", "guatemala_mid": "Guatemala (highland forest in reference)"}
 RAMP = LinearSegmentedColormap.from_list("departure", ["#1a9850", "#a6d96a", "#fee08b", "#f46d43", "#a50026"])
 PURPLE, GREY, INK, MUTED = "#7b3294", "#e9e8e3", "#0b0b0b", "#52514e"
 # MODIS IGBP land cover (2018), grouped and muted so the departure ramp stays the focus.
@@ -56,6 +56,8 @@ def describe(run: str) -> tuple[str, str, str]:
     if base.startswith("upper_midwest"):
         wave = {"upper_midwest": "reference: Wisconsin State Natural Areas", "upper_midwest_bw": "reference: Wisconsin natural areas + Boundary Waters wilderness",
                 "upper_midwest_ladder": "reference: human-modification ladder"}[base]
+    if base.startswith("sumatra"):
+        wave = {"sumatra": "reference: hand-drawn high-integrity polygons (Ardian)", "sumatra_ladder": "reference: human-modification ladder"}[base]
     return base, f"{NAMES.get(base, base)} {kind}", wave
 
 
