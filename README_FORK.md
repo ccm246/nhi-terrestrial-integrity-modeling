@@ -38,6 +38,7 @@ similarity check says whether a cell's environment looks like the reference at a
 4. [Use your own reference polygons](docs/4_other_reference_polygons.md)
 5. [Add new environmental or vegetation variables](docs/5_add_variables.md)
 6. [Where to find every output](docs/6_outputs.md)
+7. [Copy data to another machine](docs/7_copy_data_to_another_machine.md)
 
 ## Data used
 
