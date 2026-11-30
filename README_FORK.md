@@ -60,7 +60,7 @@ Run names are `NAME_forestv2` and `NAME_grassv2`. Reference is the ladder unless
 | Landscape (NAME) | Habitats | Reference variants |
 |---|---|---|
 | Adirondacks (`adirondacks`) | forest | ladder |
-| Adirondacks, wider area (`adirondacks_large_*`) | forest | see `results/transfer/README.md` |
+| Adirondacks, wider area (`adirondacks_large_*`) | forest | `adirondacks_large_ladder`: ladder over the whole box; `adirondacks_large_hm`: ladder in the park only; `adirondacks_large_wild`: park wilderness classes. See `results/transfer/README.md` |
 | Nepal, Terai Arc (`nepal_tal_2026`) | forest | ladder |
 | SEKA, Sebangau Katingan, Indonesia (`seka`) | forest | ladder |
 | Sabah, Malaysia (`sabah`) | forest | ladder |
