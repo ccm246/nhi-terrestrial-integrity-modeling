@@ -24,6 +24,18 @@ For each habitat (forest cells, or grassland cells), a cell passes a step if:
 The script uses the strictest step that leaves at least 1,000 cells (250 km², since cells are 500 m).
 If no step does, it uses the strictest one anyway. Change the minimum with `--min-pixels`.
 
+## Which step did each run use?
+
+`results/ladder_rungs_used.csv` lists the step used for each landscape and habitat. All used step 1
+(modification at most 0.1, influence below 0.08) except Guatemala and Carpathian grassland (step 2).
+To check a run yourself, or to recover the step for a reference you made earlier:
+
+```bash
+.venv/bin/python -m scripts.tools.find_ladder_rung my_landscape --ee-project YOUR_EE_PROJECT
+```
+
+It recomputes the seven steps and reports the one that matches the saved reference raster.
+
 ## Run it
 
 Needs `data/habitat/NAME_habitat_2018.tif` from [guide 2](2_forest_grassland_split.md), step 1.

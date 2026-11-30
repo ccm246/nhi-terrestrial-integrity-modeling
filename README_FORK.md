@@ -56,6 +56,9 @@ The full band list, with Earth Engine IDs, is in any `config/*_all.toml`.
 ## Landscapes run
 
 Run names are `NAME_forestv2` and `NAME_grassv2`. Reference is the ladder unless noted.
+Ladder step: step 1 (HM ≤ 0.1 and HII < 0.08, where HM is human modification and HII is human
+influence) everywhere, except Guatemala and Carpathian grassland, which used step 2 (HM ≤ 0.2 and
+HII < 0.15). The step each run used is in `results/ladder_rungs_used.csv`.
 
 | Landscape (NAME) | Habitats | Reference variants |
 |---|---|---|
